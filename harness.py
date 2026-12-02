@@ -63,12 +63,22 @@ COMPAT = {
 # A model pi's catalog does not know gets these limits; tune them for yours.
 UNKNOWN_MODEL = {"input": ["text"], "contextWindow": 128000, "maxTokens": 16384}
 NOTE = (
-    "You are working on an engineering task. Your tools act on the task's Linux"
-    " container, whose working directory is {workdir}; it has no internet"
-    " access. Read the whole instruction and the files it points to, put every"
-    " deliverable exactly where and in the format the instruction asks, and"
-    " check what you wrote. When you are done, reply with a short summary of"
-    " what you delivered and where."
+ "You are working on an engineering task. Your tools act on the task's Linux"
+ " container, whose working directory is {workdir}; it has no internet"
+ " access. Read the whole instruction and the files it points to."
+ " 1) Before any side work, list every deliverable (exact path, name, format)"
+ " and write a first valid version of each as early as you can; improve it"
+ " afterwards. Do not spend time on tracking tools, ticket systems or other"
+ " side services before a deliverable exists."
+ " 2) Search the task files for the required output specification (class names,"
+ " property sets, schemas, templates). If none exists, state every assumption"
+ " in your final message. Validate your output file with a script before you"
+ " finish."
+ " 3) Before finishing, list each checkable requirement in the instruction"
+ " (numbers, units, files, formats), verify each one, and recompute the key"
+ " numbers a second way. Confirm each deliverable exists at the exact path."
+ " When you are done, reply with a short summary of what you delivered and"
+ " where, and your assumptions."
 )
 
 
