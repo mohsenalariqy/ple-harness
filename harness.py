@@ -77,6 +77,9 @@ NOTE = (
  " 3) Before finishing, list each checkable requirement in the instruction"
  " (numbers, units, files, formats), verify each one, and recompute the key"
  " numbers a second way. Confirm each deliverable exists at the exact path."
+ " 4) If you find that a deliverable breaks a stated limit, fix it. If you"
+ " cannot fix it, say so plainly in your final message and do not describe"
+ " the deliverable as compliant."
  " When you are done, reply with a short summary of what you delivered and"
  " where, and your assumptions."
 )
